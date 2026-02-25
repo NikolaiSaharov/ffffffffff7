@@ -19,7 +19,6 @@ class _PodcastPageState extends State<PodcastPage> {
       body: Stack(
         clipBehavior: Clip.none,
         children: [
-          // Background illustration section with whale image
           Container(
             height: MediaQuery.of(context).size.height * 0.5,
             decoration: BoxDecoration(
@@ -34,10 +33,9 @@ class _PodcastPageState extends State<PodcastPage> {
             ),
             child: Stack(
               children: [
-                // Background image with whale - используем image 1.png
                 Positioned.fill(
                   child: Image.asset(
-                    'assets/images/login_bg.png', // image 1.png с китом
+                    'assets/images/login_bg.png', 
                     fit: BoxFit.cover,
                     errorBuilder: (context, error, stackTrace) {
                       return Container(
@@ -58,10 +56,8 @@ class _PodcastPageState extends State<PodcastPage> {
               ],
             ),
           ),
-          // Content Column
           Column(
             children: [
-              // App bar
               SafeArea(
                 child: Padding(
                   padding: const EdgeInsets.all(16),
@@ -84,7 +80,6 @@ class _PodcastPageState extends State<PodcastPage> {
                 ),
               ),
               SizedBox(height: MediaQuery.of(context).size.height * 0.5 - 120),
-              // Main content card
               Expanded(
                 child: Stack(
                   clipBehavior: Clip.none,
@@ -104,8 +99,7 @@ class _PodcastPageState extends State<PodcastPage> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              const SizedBox(height: 60), // Отступ для кнопки
-                          // Title
+                              const SizedBox(height: 60), 
                           const Center(
                             child: Text(
                               'Secrets of Atlantis',
@@ -117,7 +111,6 @@ class _PodcastPageState extends State<PodcastPage> {
                             ),
                           ),
                           const SizedBox(height: 16),
-                          // Follow button
                           Center(
                             child: Container(
                               padding: const EdgeInsets.symmetric(
@@ -139,7 +132,6 @@ class _PodcastPageState extends State<PodcastPage> {
                             ),
                           ),
                           const SizedBox(height: 24),
-                          // Podcast info card
                           Container(
                             padding: const EdgeInsets.all(20),
                             decoration: BoxDecoration(

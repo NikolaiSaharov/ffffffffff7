@@ -12,7 +12,6 @@ class LoginPage extends StatelessWidget {
       body: SafeArea(
         child: Stack(
           children: [
-            // Background illustration - медитативная иллюстрация внизу (image 3.png)
             Positioned(
               bottom: 0,
               left: 0,
@@ -39,7 +38,6 @@ class LoginPage extends StatelessWidget {
                 ),
               ),
             ),
-            // Content
             Column(
               children: [
                 const SizedBox(height: 60),
@@ -63,7 +61,6 @@ class LoginPage extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 60),
-                // Login buttons
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 24),
                   child: Column(
@@ -99,7 +96,6 @@ class LoginPage extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 16),
-                      // Continue with Email or Phone
                       SizedBox(
                         width: double.infinity,
                         child: ElevatedButton(
@@ -130,7 +126,6 @@ class LoginPage extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 16),
-                      // Continue with Google
                       TextButton(
                         onPressed: () {
                           Navigator.push(

@@ -11,7 +11,6 @@ class SessionDetailPage extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            // Hero section
             Container(
               width: double.infinity,
               height: 350,
@@ -27,7 +26,6 @@ class SessionDetailPage extends StatelessWidget {
               ),
               child: Stack(
                 children: [
-                  // Illustration - используем Component 1.png
                   Center(
                     child: Image.asset(
                       'assets/images/component_1.png',
@@ -89,7 +87,6 @@ class SessionDetailPage extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 32),
-                  // Play button
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton(
@@ -119,7 +116,6 @@ class SessionDetailPage extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 32),
-                  // Sessions list
                   const Text(
                     'Sessions',
                     style: TextStyle(

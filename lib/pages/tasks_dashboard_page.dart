@@ -12,12 +12,10 @@ class TasksDashboardPage extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              // Header
               Padding(
                 padding: const EdgeInsets.all(20),
                 child: Row(
                   children: [
-                    // Profile
                     Container(
                       width: 50,
                       height: 50,
@@ -117,7 +115,6 @@ class TasksDashboardPage extends StatelessWidget {
                       ],
                     ),
                     const SizedBox(height: 16),
-                    // Task cards row
                     Row(
                       children: [
                         Expanded(
@@ -146,7 +143,6 @@ class TasksDashboardPage extends StatelessWidget {
                       ],
                     ),
                     const SizedBox(height: 32),
-                    // Today's Tasks
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [

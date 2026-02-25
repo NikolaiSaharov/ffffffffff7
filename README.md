@@ -1,16 +1,14 @@
-# flutter_application_1
+![alt text](image.png)
+Здесь мы пишем что будет в заметке и она добавляется в список
 
-A new Flutter project.
+![alt text](image-1.png)
+Здесь мы пишем, что хотим поменять в названии заметки
 
-## Getting Started
+![alt text](image-2.png)
+Тута видно, что она поменялась
 
-This project is a starting point for a Flutter application.
+![alt text](image-3.png)
+Здесь добавим ещё одну заметку, для того, чтобы показать функцию удаления
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-4.png)
+А вот тута уже видно что заметки больше нет );
